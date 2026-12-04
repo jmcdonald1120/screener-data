@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-03",
   "feed": "iex",
-  "generatedAt": "2026-12-03T21:16:25+00:00",
+  "generatedAt": "2026-12-04T10:53:22+00:00",
   "count": 326,
   "data": {
     "VOO": {
@@ -11,10 +11,10 @@
       "m6": -1.9,
       "m3": -4.2,
       "trend": 1,
-      "sd": 15.4,
-      "sortino": 1.89,
+      "sd": 15.5,
+      "sortino": 1.88,
       "dollarVolM": 62.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPY": {
@@ -27,7 +27,7 @@
       "sd": 15.4,
       "sortino": 1.88,
       "dollarVolM": 1164.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IVV": {
@@ -38,9 +38,9 @@
       "m3": -4.2,
       "trend": 1,
       "sd": 15.4,
-      "sortino": 1.89,
+      "sortino": 1.88,
       "dollarVolM": 56.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VTI": {
@@ -53,7 +53,7 @@
       "sd": 15.8,
       "sortino": 1.84,
       "dollarVolM": 20.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ITOT": {
@@ -66,7 +66,7 @@
       "sd": 15.8,
       "sortino": 1.83,
       "dollarVolM": 9.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHB": {
@@ -77,9 +77,9 @@
       "m3": -4.1,
       "trend": 1,
       "sd": 15.8,
-      "sortino": 1.83,
+      "sortino": 1.84,
       "dollarVolM": 29.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHX": {
@@ -92,7 +92,7 @@
       "sd": 15.7,
       "sortino": 1.85,
       "dollarVolM": 52.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPLG": {
@@ -103,9 +103,9 @@
       "m3": 9.7,
       "trend": 12,
       "sd": 15.8,
-      "sortino": 2.39,
+      "sortino": 2.38,
       "dollarVolM": 13.2,
-      "bars": 499,
+      "bars": 498,
       "asOf": "2025-10-30"
     },
     "VV": {
@@ -118,7 +118,7 @@
       "sd": 15.8,
       "sortino": 1.88,
       "dollarVolM": 3.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MGC": {
@@ -128,10 +128,10 @@
       "m6": -2.8,
       "m3": -4.2,
       "trend": 1,
-      "sd": 16.1,
+      "sd": 16.2,
       "sortino": 1.9,
       "dollarVolM": 0.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IWB": {
@@ -144,7 +144,7 @@
       "sd": 15.8,
       "sortino": 1.84,
       "dollarVolM": 6.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "RSP": {
@@ -155,9 +155,9 @@
       "m3": 0.3,
       "trend": 5,
       "sd": 14.0,
-      "sortino": 1.8,
+      "sortino": 1.82,
       "dollarVolM": 130.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DIA": {
@@ -170,7 +170,7 @@
       "sd": 14.1,
       "sortino": 1.68,
       "dollarVolM": 39.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IWM": {
@@ -181,9 +181,9 @@
       "m3": -6.0,
       "trend": -1,
       "sd": 21.2,
-      "sortino": 1.29,
+      "sortino": 1.32,
       "dollarVolM": 304.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IJR": {
@@ -193,10 +193,10 @@
       "m6": -0.3,
       "m3": -3.8,
       "trend": 1,
-      "sd": 20.0,
-      "sortino": 1.22,
+      "sd": 20.1,
+      "sortino": 1.24,
       "dollarVolM": 35.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VB": {
@@ -207,9 +207,9 @@
       "m3": -2.4,
       "trend": 2,
       "sd": 18.9,
-      "sortino": 1.39,
+      "sortino": 1.42,
       "dollarVolM": 3.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHA": {
@@ -220,9 +220,9 @@
       "m3": -3.5,
       "trend": 1,
       "sd": 20.9,
-      "sortino": 1.35,
+      "sortino": 1.39,
       "dollarVolM": 6.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IJH": {
@@ -233,9 +233,9 @@
       "m3": -1.9,
       "trend": 1,
       "sd": 18.0,
-      "sortino": 1.33,
+      "sortino": 1.36,
       "dollarVolM": 33.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VO": {
@@ -246,9 +246,9 @@
       "m3": -0.3,
       "trend": 4,
       "sd": 14.9,
-      "sortino": 1.73,
+      "sortino": 1.76,
       "dollarVolM": 7.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MDY": {
@@ -259,9 +259,9 @@
       "m3": -2.0,
       "trend": 1,
       "sd": 17.9,
-      "sortino": 1.31,
+      "sortino": 1.34,
       "dollarVolM": 13.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IWR": {
@@ -272,9 +272,9 @@
       "m3": -1.1,
       "trend": 4,
       "sd": 16.0,
-      "sortino": 1.66,
+      "sortino": 1.69,
       "dollarVolM": 8.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VXF": {
@@ -285,9 +285,9 @@
       "m3": -4.3,
       "trend": 1,
       "sd": 20.3,
-      "sortino": 1.39,
+      "sortino": 1.43,
       "dollarVolM": 4.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "QQQ": {
@@ -298,9 +298,9 @@
       "m3": -6.3,
       "trend": -2,
       "sd": 21.5,
-      "sortino": 1.53,
-      "dollarVolM": 496.1,
-      "bars": 773,
+      "sortino": 1.52,
+      "dollarVolM": 496.2,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "QQQM": {
@@ -311,9 +311,9 @@
       "m3": -6.2,
       "trend": -2,
       "sd": 21.6,
-      "sortino": 1.53,
+      "sortino": 1.52,
       "dollarVolM": 23.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VUG": {
@@ -324,9 +324,9 @@
       "m3": -6.9,
       "trend": -2,
       "sd": 20.8,
-      "sortino": 1.5,
+      "sortino": 1.49,
       "dollarVolM": 25.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHG": {
@@ -337,9 +337,9 @@
       "m3": -6.8,
       "trend": -1,
       "sd": 20.4,
-      "sortino": 1.53,
+      "sortino": 1.52,
       "dollarVolM": 23.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IWF": {
@@ -350,9 +350,9 @@
       "m3": -8.2,
       "trend": -5,
       "sd": 20.9,
-      "sortino": 1.33,
+      "sortino": 1.31,
       "dollarVolM": 31.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MGK": {
@@ -363,9 +363,9 @@
       "m3": -7.1,
       "trend": -2,
       "sd": 21.3,
-      "sortino": 1.5,
+      "sortino": 1.49,
       "dollarVolM": 3.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VONG": {
@@ -376,9 +376,9 @@
       "m3": -8.3,
       "trend": -5,
       "sd": 21.0,
-      "sortino": 1.33,
+      "sortino": 1.32,
       "dollarVolM": 4.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IUSG": {
@@ -389,9 +389,9 @@
       "m3": -8.0,
       "trend": -3,
       "sd": 20.6,
-      "sortino": 1.62,
+      "sortino": 1.63,
       "dollarVolM": 2.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPYG": {
@@ -401,10 +401,10 @@
       "m6": -7.7,
       "m3": -8.3,
       "trend": -3,
-      "sd": 20.6,
-      "sortino": 1.63,
+      "sd": 20.7,
+      "sortino": 1.62,
       "dollarVolM": 10.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IVW": {
@@ -415,9 +415,9 @@
       "m3": -8.4,
       "trend": -3,
       "sd": 20.6,
-      "sortino": 1.62,
+      "sortino": 1.61,
       "dollarVolM": 10.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "RPG": {
@@ -428,9 +428,9 @@
       "m3": -7.7,
       "trend": -5,
       "sd": 25.5,
-      "sortino": 1.21,
+      "sortino": 1.22,
       "dollarVolM": 0.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ONEQ": {
@@ -441,9 +441,9 @@
       "m3": -6.6,
       "trend": -1,
       "sd": 21.2,
-      "sortino": 1.58,
+      "sortino": 1.57,
       "dollarVolM": 0.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VTV": {
@@ -454,9 +454,9 @@
       "m3": -0.2,
       "trend": 5,
       "sd": 12.4,
-      "sortino": 2.25,
+      "sortino": 2.27,
       "dollarVolM": 23.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHV": {
@@ -467,9 +467,9 @@
       "m3": -0.5,
       "trend": 4,
       "sd": 12.8,
-      "sortino": 2.11,
+      "sortino": 2.14,
       "dollarVolM": 8.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IWD": {
@@ -480,9 +480,9 @@
       "m3": -0.2,
       "trend": 7,
       "sd": 13.1,
-      "sortino": 2.26,
+      "sortino": 2.28,
       "dollarVolM": 19.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VONV": {
@@ -493,9 +493,9 @@
       "m3": -0.2,
       "trend": 7,
       "sd": 13.2,
-      "sortino": 2.27,
+      "sortino": 2.3,
       "dollarVolM": 1.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IUSV": {
@@ -506,9 +506,9 @@
       "m3": 0.9,
       "trend": 5,
       "sd": 12.7,
-      "sortino": 1.9,
+      "sortino": 1.92,
       "dollarVolM": 1.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPYV": {
@@ -519,9 +519,9 @@
       "m3": 1.0,
       "trend": 5,
       "sd": 12.4,
-      "sortino": 1.95,
+      "sortino": 1.96,
       "dollarVolM": 5.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IVE": {
@@ -534,7 +534,7 @@
       "sd": 12.5,
       "sortino": 1.93,
       "dollarVolM": 9.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "RPV": {
@@ -545,9 +545,9 @@
       "m3": -2.3,
       "trend": 4,
       "sd": 15.1,
-      "sortino": 1.98,
+      "sortino": 2.04,
       "dollarVolM": 0.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VLUE": {
@@ -558,9 +558,9 @@
       "m3": -7.9,
       "trend": 3,
       "sd": 18.6,
-      "sortino": 2.28,
+      "sortino": 2.25,
       "dollarVolM": 3.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MOAT": {
@@ -573,7 +573,7 @@
       "sd": 15.8,
       "sortino": 1.55,
       "dollarVolM": 2.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "COWZ": {
@@ -584,9 +584,9 @@
       "m3": -3.4,
       "trend": 6,
       "sd": 15.1,
-      "sortino": 1.38,
+      "sortino": 1.42,
       "dollarVolM": 3.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FVAL": {
@@ -599,7 +599,7 @@
       "sd": 13.7,
       "sortino": 2.01,
       "dollarVolM": 0.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHD": {
@@ -610,9 +610,9 @@
       "m3": 2.3,
       "trend": 9,
       "sd": 13.3,
-      "sortino": 2.06,
+      "sortino": 2.08,
       "dollarVolM": 41.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VYM": {
@@ -623,9 +623,9 @@
       "m3": -1.0,
       "trend": 3,
       "sd": 12.6,
-      "sortino": 2.1,
+      "sortino": 2.12,
       "dollarVolM": 3.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DVY": {
@@ -636,9 +636,9 @@
       "m3": -1.8,
       "trend": 3,
       "sd": 13.7,
-      "sortino": 1.85,
+      "sortino": 1.88,
       "dollarVolM": 2.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SDY": {
@@ -649,9 +649,9 @@
       "m3": 5.4,
       "trend": 8,
       "sd": 12.2,
-      "sortino": 1.82,
+      "sortino": 1.84,
       "dollarVolM": 1.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VIG": {
@@ -664,7 +664,7 @@
       "sd": 12.6,
       "sortino": 2.04,
       "dollarVolM": 7.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DGRO": {
@@ -675,9 +675,9 @@
       "m3": 1.7,
       "trend": 6,
       "sd": 11.9,
-      "sortino": 2.32,
+      "sortino": 2.33,
       "dollarVolM": 4.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "HDV": {
@@ -688,9 +688,9 @@
       "m3": 3.8,
       "trend": 9,
       "sd": 11.8,
-      "sortino": 2.36,
+      "sortino": 2.4,
       "dollarVolM": 10.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "NOBL": {
@@ -700,10 +700,10 @@
       "m6": 13.3,
       "m3": 5.2,
       "trend": 9,
-      "sd": 12.9,
-      "sortino": 1.58,
+      "sd": 13.0,
+      "sortino": 1.6,
       "dollarVolM": 2.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPYD": {
@@ -714,9 +714,9 @@
       "m3": 0.3,
       "trend": 5,
       "sd": 14.2,
-      "sortino": 1.74,
+      "sortino": 1.77,
       "dollarVolM": 2.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DGRW": {
@@ -727,9 +727,9 @@
       "m3": -4.4,
       "trend": 0,
       "sd": 13.2,
-      "sortino": 1.69,
+      "sortino": 1.68,
       "dollarVolM": 2.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FDVV": {
@@ -740,9 +740,9 @@
       "m3": -3.7,
       "trend": 2,
       "sd": 12.9,
-      "sortino": 2.09,
+      "sortino": 2.12,
       "dollarVolM": 2.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MTUM": {
@@ -752,10 +752,10 @@
       "m6": -16.3,
       "m3": -9.0,
       "trend": -6,
-      "sd": 24.8,
+      "sd": 24.9,
       "sortino": 1.41,
       "dollarVolM": 11.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "QUAL": {
@@ -766,9 +766,9 @@
       "m3": -1.9,
       "trend": 2,
       "sd": 14.9,
-      "sortino": 1.81,
+      "sortino": 1.8,
       "dollarVolM": 6.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "USMV": {
@@ -779,9 +779,9 @@
       "m3": 1.8,
       "trend": 6,
       "sd": 10.4,
-      "sortino": 1.83,
+      "sortino": 1.82,
       "dollarVolM": 12.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPMO": {
@@ -792,9 +792,9 @@
       "m3": -11.1,
       "trend": -6,
       "sd": 23.7,
-      "sortino": 1.94,
+      "sortino": 1.95,
       "dollarVolM": 6.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "JQUA": {
@@ -807,7 +807,7 @@
       "sd": 14.2,
       "sortino": 2.11,
       "dollarVolM": 2.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPHQ": {
@@ -820,7 +820,7 @@
       "sd": 15.3,
       "sortino": 1.87,
       "dollarVolM": 4.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPLV": {
@@ -833,7 +833,7 @@
       "sd": 11.3,
       "sortino": 1.45,
       "dollarVolM": 12.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ACWV": {
@@ -846,21 +846,21 @@
       "sd": 9.0,
       "sortino": 1.99,
       "dollarVolM": 0.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VFMO": {
       "px": 200.12,
       "ret3": 22.6,
       "m12": 6.3,
-      "m6": -15.2,
+      "m6": -15.6,
       "m3": -11.2,
       "trend": -10,
       "sd": 23.5,
       "sortino": 1.49,
       "dollarVolM": 0.4,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "FDLO": {
       "px": 74.82,
@@ -872,7 +872,7 @@
       "sd": 10.8,
       "sortino": 2.1,
       "dollarVolM": 0.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ONEO": {
@@ -881,12 +881,12 @@
       "m12": 20.2,
       "m6": 5.7,
       "m3": 0.2,
-      "trend": 5,
+      "trend": 4,
       "sd": 14.7,
       "sortino": 3.76,
       "dollarVolM": 0.0,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "XLK": {
       "px": 167.11,
@@ -896,9 +896,9 @@
       "m3": -10.1,
       "trend": -3,
       "sd": 26.8,
-      "sortino": 1.39,
+      "sortino": 1.38,
       "dollarVolM": 130.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VGT": {
@@ -909,9 +909,9 @@
       "m3": -9.7,
       "trend": -2,
       "sd": 26.4,
-      "sortino": 1.5,
+      "sortino": 1.49,
       "dollarVolM": 14.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYW": {
@@ -922,9 +922,9 @@
       "m3": -10.5,
       "trend": -3,
       "sd": 26.0,
-      "sortino": 1.54,
+      "sortino": 1.53,
       "dollarVolM": 4.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FTEC": {
@@ -937,7 +937,7 @@
       "sd": 26.2,
       "sortino": 1.5,
       "dollarVolM": 3.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IGM": {
@@ -950,7 +950,7 @@
       "sd": 26.4,
       "sortino": 1.65,
       "dollarVolM": 3.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IXN": {
@@ -961,9 +961,9 @@
       "m3": -10.9,
       "trend": -3,
       "sd": 27.6,
-      "sortino": 1.48,
+      "sortino": 1.47,
       "dollarVolM": 4.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SMH": {
@@ -976,7 +976,7 @@
       "sd": 40.2,
       "sortino": 1.64,
       "dollarVolM": 262.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SOXX": {
@@ -989,7 +989,7 @@
       "sd": 43.3,
       "sortino": 1.44,
       "dollarVolM": 232.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XSD": {
@@ -1000,9 +1000,9 @@
       "m3": -7.3,
       "trend": -7,
       "sd": 43.8,
-      "sortino": 1.28,
+      "sortino": 1.29,
       "dollarVolM": 1.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PSI": {
@@ -1013,9 +1013,9 @@
       "m3": -13.0,
       "trend": -15,
       "sd": 47.1,
-      "sortino": 1.38,
+      "sortino": 1.36,
       "dollarVolM": 2.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FTXL": {
@@ -1025,10 +1025,10 @@
       "m6": -26.7,
       "m3": -8.8,
       "trend": -8,
-      "sd": 43.6,
-      "sortino": 1.55,
+      "sd": 43.7,
+      "sortino": 1.53,
       "dollarVolM": 1.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SOXQ": {
@@ -1038,10 +1038,10 @@
       "m6": -26.5,
       "m3": -11.8,
       "trend": -9,
-      "sd": 42.8,
+      "sd": 42.9,
       "sortino": 1.52,
       "dollarVolM": 4.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IGV": {
@@ -1054,7 +1054,7 @@
       "sd": 27.5,
       "sortino": 0.85,
       "dollarVolM": 72.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "WCLD": {
@@ -1064,10 +1064,10 @@
       "m6": 30.1,
       "m3": 2.8,
       "trend": 24,
-      "sd": 32.5,
-      "sortino": 0.85,
+      "sd": 32.6,
+      "sortino": 0.87,
       "dollarVolM": 1.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SKYY": {
@@ -1078,9 +1078,9 @@
       "m3": -5.5,
       "trend": 11,
       "sd": 28.9,
-      "sortino": 1.39,
+      "sortino": 1.41,
       "dollarVolM": 2.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "CLOU": {
@@ -1091,23 +1091,23 @@
       "m3": -4.5,
       "trend": 12,
       "sd": 28.8,
-      "sortino": 0.83,
+      "sortino": 0.86,
       "dollarVolM": 0.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XSW": {
       "px": 208.19,
-      "ret3": 15.7,
-      "m12": 13.1,
-      "m6": 19.4,
-      "m3": 3.4,
+      "ret3": 15.5,
+      "m12": 11.9,
+      "m6": 18.2,
+      "m3": 0.3,
       "trend": 17,
       "sd": 27.7,
       "sortino": 1.14,
       "dollarVolM": 0.3,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "FDN": {
       "px": 266.47,
@@ -1117,9 +1117,9 @@
       "m3": -9.1,
       "trend": -1,
       "sd": 22.6,
-      "sortino": 1.23,
+      "sortino": 1.24,
       "dollarVolM": 2.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XLC": {
@@ -1132,7 +1132,7 @@
       "sd": 17.3,
       "sortino": 1.55,
       "dollarVolM": 68.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VOX": {
@@ -1143,9 +1143,9 @@
       "m3": -3.6,
       "trend": -2,
       "sd": 18.9,
-      "sortino": 1.58,
+      "sortino": 1.59,
       "dollarVolM": 2.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FCOM": {
@@ -1156,9 +1156,9 @@
       "m3": -3.4,
       "trend": -2,
       "sd": 18.7,
-      "sortino": 1.6,
+      "sortino": 1.61,
       "dollarVolM": 0.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYZ": {
@@ -1169,23 +1169,23 @@
       "m3": -4.0,
       "trend": -1,
       "sd": 19.3,
-      "sortino": 1.84,
+      "sortino": 1.89,
       "dollarVolM": 2.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SOCL": {
       "px": 36.14,
-      "ret3": -2.3,
-      "m12": -34.2,
-      "m6": -25.5,
+      "ret3": -2.1,
+      "m12": -34.3,
+      "m6": -23.6,
       "m3": -19.7,
       "trend": -19,
       "sd": 26.9,
       "sortino": 0.33,
       "dollarVolM": 0.0,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "XLY": {
       "px": 120.74,
@@ -1197,7 +1197,7 @@
       "sd": 21.1,
       "sortino": 1.15,
       "dollarVolM": 81.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VCR": {
@@ -1210,7 +1210,7 @@
       "sd": 21.8,
       "sortino": 1.09,
       "dollarVolM": 1.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FDIS": {
@@ -1223,7 +1223,7 @@
       "sd": 21.5,
       "sortino": 1.1,
       "dollarVolM": 0.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYC": {
@@ -1234,9 +1234,9 @@
       "m3": 4.0,
       "trend": 5,
       "sd": 18.0,
-      "sortino": 1.39,
+      "sortino": 1.38,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PEZ": {
@@ -1250,7 +1250,7 @@
       "sortino": 1.21,
       "dollarVolM": 0.0,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "XRT": {
       "px": 87.09,
@@ -1260,9 +1260,9 @@
       "m3": 0.6,
       "trend": 2,
       "sd": 22.9,
-      "sortino": 1.0,
+      "sortino": 1.01,
       "dollarVolM": 30.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XLP": {
@@ -1275,7 +1275,7 @@
       "sd": 13.4,
       "sortino": 1.45,
       "dollarVolM": 174.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VDC": {
@@ -1286,9 +1286,9 @@
       "m3": 8.9,
       "trend": 9,
       "sd": 13.4,
-      "sortino": 1.56,
+      "sortino": 1.54,
       "dollarVolM": 1.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FSTA": {
@@ -1298,10 +1298,10 @@
       "m6": 13.9,
       "m3": 9.4,
       "trend": 9,
-      "sd": 13.3,
-      "sortino": 1.59,
+      "sd": 13.4,
+      "sortino": 1.6,
       "dollarVolM": 0.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYK": {
@@ -1312,9 +1312,9 @@
       "m3": 5.5,
       "trend": 8,
       "sd": 13.2,
-      "sortino": 1.23,
+      "sortino": 1.25,
       "dollarVolM": 2.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "KXI": {
@@ -1324,10 +1324,10 @@
       "m6": 11.2,
       "m3": 6.8,
       "trend": 7,
-      "sd": 12.8,
+      "sd": 12.9,
       "sortino": 1.35,
       "dollarVolM": 0.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XLF": {
@@ -1338,9 +1338,9 @@
       "m3": -3.0,
       "trend": 5,
       "sd": 16.2,
-      "sortino": 1.76,
+      "sortino": 1.77,
       "dollarVolM": 161.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VFH": {
@@ -1351,9 +1351,9 @@
       "m3": -4.2,
       "trend": 4,
       "sd": 17.1,
-      "sortino": 1.71,
+      "sortino": 1.72,
       "dollarVolM": 2.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYF": {
@@ -1364,9 +1364,9 @@
       "m3": -6.2,
       "trend": 2,
       "sd": 16.9,
-      "sortino": 1.79,
+      "sortino": 1.8,
       "dollarVolM": 1.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "KRE": {
@@ -1377,9 +1377,9 @@
       "m3": -10.0,
       "trend": -5,
       "sd": 26.9,
-      "sortino": 1.14,
+      "sortino": 1.17,
       "dollarVolM": 154.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "KBE": {
@@ -1390,9 +1390,9 @@
       "m3": -10.0,
       "trend": -4,
       "sd": 24.5,
-      "sortino": 1.3,
+      "sortino": 1.33,
       "dollarVolM": 14.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IAI": {
@@ -1405,7 +1405,7 @@
       "sd": 21.3,
       "sortino": 1.81,
       "dollarVolM": 0.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IAK": {
@@ -1416,9 +1416,9 @@
       "m3": 1.3,
       "trend": 7,
       "sd": 16.8,
-      "sortino": 1.56,
+      "sortino": 1.54,
       "dollarVolM": 0.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "KIE": {
@@ -1429,9 +1429,9 @@
       "m3": -0.6,
       "trend": 7,
       "sd": 17.3,
-      "sortino": 1.32,
+      "sortino": 1.33,
       "dollarVolM": 9.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "KBWB": {
@@ -1442,9 +1442,9 @@
       "m3": -13.7,
       "trend": -5,
       "sd": 23.4,
-      "sortino": 1.81,
+      "sortino": 1.83,
       "dollarVolM": 14.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FNCL": {
@@ -1455,9 +1455,9 @@
       "m3": -4.4,
       "trend": 4,
       "sd": 17.0,
-      "sortino": 1.76,
+      "sortino": 1.78,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XLV": {
@@ -1468,9 +1468,9 @@
       "m3": 5.7,
       "trend": 13,
       "sd": 15.3,
-      "sortino": 1.42,
+      "sortino": 1.4,
       "dollarVolM": 213.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VHT": {
@@ -1481,9 +1481,9 @@
       "m3": 5.0,
       "trend": 13,
       "sd": 15.3,
-      "sortino": 1.48,
+      "sortino": 1.47,
       "dollarVolM": 2.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYH": {
@@ -1494,9 +1494,9 @@
       "m3": 5.3,
       "trend": 13,
       "sd": 15.5,
-      "sortino": 1.39,
+      "sortino": 1.37,
       "dollarVolM": 3.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IHI": {
@@ -1507,9 +1507,9 @@
       "m3": 3.8,
       "trend": 5,
       "sd": 18.8,
-      "sortino": 0.6,
+      "sortino": 0.61,
       "dollarVolM": 15.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IBB": {
@@ -1520,9 +1520,9 @@
       "m3": 6.1,
       "trend": 20,
       "sd": 22.0,
-      "sortino": 1.59,
+      "sortino": 1.6,
       "dollarVolM": 28.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XBI": {
@@ -1533,9 +1533,9 @@
       "m3": 0.1,
       "trend": 14,
       "sd": 28.7,
-      "sortino": 1.63,
+      "sortino": 1.68,
       "dollarVolM": 101.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IHF": {
@@ -1545,10 +1545,10 @@
       "m6": 10.0,
       "m3": -2.2,
       "trend": 7,
-      "sd": 233.9,
-      "sortino": 2.32,
+      "sd": 234.1,
+      "sortino": 2.31,
       "dollarVolM": 3.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PPH": {
@@ -1559,9 +1559,9 @@
       "m3": 4.1,
       "trend": 11,
       "sd": 17.0,
-      "sortino": 1.64,
+      "sortino": 1.6,
       "dollarVolM": 3.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FHLC": {
@@ -1572,9 +1572,9 @@
       "m3": 4.8,
       "trend": 13,
       "sd": 15.2,
-      "sortino": 1.49,
+      "sortino": 1.48,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XHE": {
@@ -1585,9 +1585,9 @@
       "m3": -1.3,
       "trend": 7,
       "sd": 20.6,
-      "sortino": 0.78,
+      "sortino": 0.81,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ARKG": {
@@ -1598,9 +1598,9 @@
       "m3": -2.6,
       "trend": 18,
       "sd": 45.9,
-      "sortino": 0.95,
+      "sortino": 0.99,
       "dollarVolM": 14.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XLI": {
@@ -1611,9 +1611,9 @@
       "m3": -1.0,
       "trend": 0,
       "sd": 17.2,
-      "sortino": 1.75,
+      "sortino": 1.76,
       "dollarVolM": 119.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VIS": {
@@ -1624,9 +1624,9 @@
       "m3": -0.8,
       "trend": -1,
       "sd": 18.1,
-      "sortino": 1.69,
+      "sortino": 1.7,
       "dollarVolM": 1.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYJ": {
@@ -1637,9 +1637,9 @@
       "m3": 1.7,
       "trend": 3,
       "sd": 17.2,
-      "sortino": 1.58,
+      "sortino": 1.61,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PAVE": {
@@ -1650,9 +1650,9 @@
       "m3": -0.2,
       "trend": 0,
       "sd": 21.4,
-      "sortino": 1.56,
+      "sortino": 1.58,
       "dollarVolM": 5.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ITA": {
@@ -1663,9 +1663,9 @@
       "m3": -1.9,
       "trend": -2,
       "sd": 20.8,
-      "sortino": 1.75,
+      "sortino": 1.76,
       "dollarVolM": 6.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IFRA": {
@@ -1676,9 +1676,9 @@
       "m3": 1.3,
       "trend": 1,
       "sd": 16.8,
-      "sortino": 1.77,
+      "sortino": 1.75,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FIDU": {
@@ -1689,9 +1689,9 @@
       "m3": -0.8,
       "trend": -1,
       "sd": 18.0,
-      "sortino": 1.68,
+      "sortino": 1.7,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "JETS": {
@@ -1702,9 +1702,9 @@
       "m3": 1.9,
       "trend": 2,
       "sd": 31.9,
-      "sortino": 1.23,
+      "sortino": 1.25,
       "dollarVolM": 10.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XLE": {
@@ -1715,9 +1715,9 @@
       "m3": -2.2,
       "trend": 5,
       "sd": 22.0,
-      "sortino": 1.1,
+      "sortino": 1.12,
       "dollarVolM": 226.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VDE": {
@@ -1728,9 +1728,9 @@
       "m3": -3.7,
       "trend": 4,
       "sd": 22.5,
-      "sortino": 1.01,
+      "sortino": 1.06,
       "dollarVolM": 2.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYE": {
@@ -1741,9 +1741,9 @@
       "m3": -2.6,
       "trend": 5,
       "sd": 21.7,
-      "sortino": 1.07,
+      "sortino": 1.1,
       "dollarVolM": 4.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XOP": {
@@ -1754,9 +1754,9 @@
       "m3": -10.1,
       "trend": -1,
       "sd": 28.7,
-      "sortino": 0.54,
+      "sortino": 0.58,
       "dollarVolM": 29.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "OIH": {
@@ -1767,9 +1767,9 @@
       "m3": -15.2,
       "trend": -9,
       "sd": 31.9,
-      "sortino": 0.41,
+      "sortino": 0.44,
       "dollarVolM": 7.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "AMLP": {
@@ -1780,9 +1780,9 @@
       "m3": -8.0,
       "trend": -2,
       "sd": 15.1,
-      "sortino": 1.3,
+      "sortino": 1.33,
       "dollarVolM": 2.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FCG": {
@@ -1793,9 +1793,9 @@
       "m3": -10.1,
       "trend": -3,
       "sd": 28.1,
-      "sortino": 0.42,
+      "sortino": 0.46,
       "dollarVolM": 1.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FENY": {
@@ -1806,9 +1806,9 @@
       "m3": -3.7,
       "trend": 4,
       "sd": 22.2,
-      "sortino": 1.05,
+      "sortino": 1.08,
       "dollarVolM": 2.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IEO": {
@@ -1821,21 +1821,21 @@
       "sd": 26.9,
       "sortino": 0.79,
       "dollarVolM": 0.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PXE": {
       "px": 38.84,
-      "ret3": 10.3,
-      "m12": 30.5,
-      "m6": 5.0,
-      "m3": -6.5,
+      "ret3": 10.4,
+      "m12": 30.7,
+      "m6": 5.4,
+      "m3": -7.3,
       "trend": 2,
       "sd": 28.1,
-      "sortino": 0.6,
+      "sortino": 0.61,
       "dollarVolM": 0.0,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "XLU": {
       "px": 44.64,
@@ -1845,9 +1845,9 @@
       "m3": 4.5,
       "trend": 2,
       "sd": 16.0,
-      "sortino": 1.46,
+      "sortino": 1.47,
       "dollarVolM": 82.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VPU": {
@@ -1858,9 +1858,9 @@
       "m3": 3.9,
       "trend": 1,
       "sd": 15.7,
-      "sortino": 1.46,
+      "sortino": 1.47,
       "dollarVolM": 1.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IDU": {
@@ -1871,9 +1871,9 @@
       "m3": 4.8,
       "trend": 2,
       "sd": 14.8,
-      "sortino": 1.54,
+      "sortino": 1.56,
       "dollarVolM": 0.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FUTY": {
@@ -1886,7 +1886,7 @@
       "sd": 15.5,
       "sortino": 1.5,
       "dollarVolM": 0.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XLB": {
@@ -1897,9 +1897,9 @@
       "m3": -0.4,
       "trend": 3,
       "sd": 17.6,
-      "sortino": 1.06,
+      "sortino": 1.07,
       "dollarVolM": 68.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VAW": {
@@ -1910,9 +1910,9 @@
       "m3": -3.8,
       "trend": 0,
       "sd": 17.7,
-      "sortino": 1.0,
+      "sortino": 1.03,
       "dollarVolM": 0.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYM": {
@@ -1923,9 +1923,9 @@
       "m3": -7.2,
       "trend": -2,
       "sd": 18.4,
-      "sortino": 1.13,
+      "sortino": 1.15,
       "dollarVolM": 1.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XME": {
@@ -1936,23 +1936,23 @@
       "m3": -22.9,
       "trend": -17,
       "sd": 32.5,
-      "sortino": 1.1,
+      "sortino": 1.12,
       "dollarVolM": 9.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FMAT": {
       "px": 57.88,
       "ret3": 10.1,
-      "m12": 12.8,
-      "m6": -2.8,
-      "m3": -3.3,
+      "m12": 13.7,
+      "m6": -2.6,
+      "m3": -3.8,
       "trend": -1,
       "sd": 18.5,
       "sortino": 0.94,
       "dollarVolM": 0.0,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "LIT": {
       "px": 57.4,
@@ -1962,9 +1962,9 @@
       "m3": -22.9,
       "trend": -21,
       "sd": 32.4,
-      "sortino": 0.51,
+      "sortino": 0.49,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "REMX": {
@@ -1975,9 +1975,9 @@
       "m3": -35.5,
       "trend": -38,
       "sd": 42.2,
-      "sortino": 0.14,
+      "sortino": 0.16,
       "dollarVolM": 2.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "WOOD": {
@@ -1988,9 +1988,9 @@
       "m3": -11.8,
       "trend": -9,
       "sd": 16.9,
-      "sortino": -0.19,
+      "sortino": -0.22,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MOO": {
@@ -2001,9 +2001,9 @@
       "m3": -8.0,
       "trend": -1,
       "sd": 15.9,
-      "sortino": 0.61,
+      "sortino": 0.67,
       "dollarVolM": 0.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XLRE": {
@@ -2014,9 +2014,9 @@
       "m3": 0.1,
       "trend": 2,
       "sd": 16.5,
-      "sortino": 1.05,
+      "sortino": 1.1,
       "dollarVolM": 34.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VNQ": {
@@ -2027,9 +2027,9 @@
       "m3": -0.1,
       "trend": 2,
       "sd": 16.4,
-      "sortino": 1.07,
+      "sortino": 1.11,
       "dollarVolM": 32.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IYR": {
@@ -2040,9 +2040,9 @@
       "m3": -0.7,
       "trend": 1,
       "sd": 16.3,
-      "sortino": 1.02,
+      "sortino": 1.06,
       "dollarVolM": 52.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHH": {
@@ -2052,10 +2052,10 @@
       "m6": 1.5,
       "m3": 0.2,
       "trend": 2,
-      "sd": 16.2,
-      "sortino": 1.13,
+      "sd": 16.1,
+      "sortino": 1.19,
       "dollarVolM": 16.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "RWR": {
@@ -2066,9 +2066,9 @@
       "m3": 0.5,
       "trend": 3,
       "sd": 16.4,
-      "sortino": 1.27,
+      "sortino": 1.34,
       "dollarVolM": 0.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ICF": {
@@ -2079,9 +2079,9 @@
       "m3": 1.1,
       "trend": 2,
       "sd": 16.1,
-      "sortino": 1.13,
+      "sortino": 1.19,
       "dollarVolM": 0.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "REM": {
@@ -2091,10 +2091,10 @@
       "m6": -22.5,
       "m3": -23.9,
       "trend": -20,
-      "sd": 20.2,
-      "sortino": 0.08,
+      "sd": 20.1,
+      "sortino": 0.12,
       "dollarVolM": 1.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VNQI": {
@@ -2105,9 +2105,9 @@
       "m3": -4.8,
       "trend": -5,
       "sd": 14.1,
-      "sortino": 0.81,
+      "sortino": 0.85,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FREL": {
@@ -2118,9 +2118,9 @@
       "m3": -0.0,
       "trend": 2,
       "sd": 16.3,
-      "sortino": 1.06,
+      "sortino": 1.13,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ARKK": {
@@ -2131,9 +2131,9 @@
       "m3": -14.4,
       "trend": -4,
       "sd": 40.1,
-      "sortino": 1.03,
+      "sortino": 1.05,
       "dollarVolM": 37.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ARKW": {
@@ -2144,9 +2144,9 @@
       "m3": -11.7,
       "trend": -1,
       "sd": 35.8,
-      "sortino": 1.47,
+      "sortino": 1.48,
       "dollarVolM": 0.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ARKF": {
@@ -2156,10 +2156,10 @@
       "m6": -2.7,
       "m3": -17.5,
       "trend": -6,
-      "sd": 34.6,
-      "sortino": 1.17,
+      "sd": 34.7,
+      "sortino": 1.18,
       "dollarVolM": 0.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ARKQ": {
@@ -2169,10 +2169,10 @@
       "m6": -23.7,
       "m3": -13.0,
       "trend": -12,
-      "sd": 33.5,
-      "sortino": 1.36,
+      "sd": 33.6,
+      "sortino": 1.38,
       "dollarVolM": 0.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BOTZ": {
@@ -2185,7 +2185,7 @@
       "sd": 26.1,
       "sortino": 0.66,
       "dollarVolM": 1.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ROBO": {
@@ -2198,20 +2198,20 @@
       "sd": 26.2,
       "sortino": 0.88,
       "dollarVolM": 0.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IRBO": {
       "px": 31.52,
-      "ret3": 9.9,
-      "m12": 7.4,
+      "ret3": 5.7,
+      "m12": 4.3,
       "m6": -5.3,
       "m3": -5.9,
       "trend": -5,
-      "sd": 19.8,
-      "sortino": 0.8,
+      "sd": 19.6,
+      "sortino": 0.52,
       "dollarVolM": 0.1,
-      "bars": 192,
+      "bars": 191,
       "asOf": "2024-08-09"
     },
     "AIQ": {
@@ -2224,21 +2224,21 @@
       "sd": 26.2,
       "sortino": 1.53,
       "dollarVolM": 6.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ROBT": {
       "px": 52.86,
-      "ret3": 8.5,
+      "ret3": 8.6,
       "m12": 2.3,
-      "m6": -10.8,
-      "m3": -9.3,
+      "m6": -10.9,
+      "m3": -10.7,
       "trend": -3,
       "sd": 25.1,
-      "sortino": 0.75,
+      "sortino": 0.77,
       "dollarVolM": 0.0,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "IGPT": {
       "px": 78.2,
@@ -2250,7 +2250,7 @@
       "sd": 34.5,
       "sortino": 1.4,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "QTUM": {
@@ -2263,7 +2263,7 @@
       "sd": 31.2,
       "sortino": 1.93,
       "dollarVolM": 1.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BLOK": {
@@ -2273,10 +2273,10 @@
       "m6": -29.9,
       "m3": -29.0,
       "trend": -21,
-      "sd": 41.7,
-      "sortino": 1.25,
+      "sd": 41.8,
+      "sortino": 1.26,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "HACK": {
@@ -2287,9 +2287,9 @@
       "m3": 27.0,
       "trend": 39,
       "sd": 28.2,
-      "sortino": 1.98,
+      "sortino": 2.01,
       "dollarVolM": 3.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "CIBR": {
@@ -2299,10 +2299,10 @@
       "m6": 22.4,
       "m3": 16.1,
       "trend": 28,
-      "sd": 25.9,
-      "sortino": 1.9,
+      "sd": 26.0,
+      "sortino": 1.92,
       "dollarVolM": 12.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BUG": {
@@ -2313,9 +2313,9 @@
       "m3": 36.1,
       "trend": 52,
       "sd": 31.4,
-      "sortino": 1.64,
+      "sortino": 1.65,
       "dollarVolM": 10.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IHAK": {
@@ -2328,7 +2328,7 @@
       "sd": 25.4,
       "sortino": 1.77,
       "dollarVolM": 1.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FINX": {
@@ -2341,7 +2341,7 @@
       "sd": 27.8,
       "sortino": 0.4,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SNSR": {
@@ -2351,24 +2351,24 @@
       "m6": -21.8,
       "m3": -11.6,
       "trend": -9,
-      "sd": 28.2,
-      "sortino": 0.9,
+      "sd": 28.0,
+      "sortino": 0.8,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DRIV": {
       "px": 27.79,
       "ret3": 8.0,
-      "m12": -4.0,
-      "m6": -34.0,
-      "m3": -18.3,
+      "m12": -4.9,
+      "m6": -33.6,
+      "m3": -19.5,
       "trend": -18,
       "sd": 27.6,
-      "sortino": 0.64,
+      "sortino": 0.65,
       "dollarVolM": 0.0,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "ESPO": {
       "px": 101.24,
@@ -2378,9 +2378,9 @@
       "m3": 4.5,
       "trend": 7,
       "sd": 21.5,
-      "sortino": 1.7,
+      "sortino": 1.72,
       "dollarVolM": 0.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "HERO": {
@@ -2393,21 +2393,21 @@
       "sd": 21.5,
       "sortino": 1.29,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XT": {
       "px": 82.12,
-      "ret3": 17.9,
-      "m12": 20.2,
-      "m6": -1.6,
-      "m3": 0.6,
+      "ret3": 17.7,
+      "m12": 19.7,
+      "m6": -1.7,
+      "m3": -0.5,
       "trend": 4,
       "sd": 19.2,
-      "sortino": 1.53,
+      "sortino": 1.56,
       "dollarVolM": 0.1,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "IDNA": {
       "px": 41.75,
@@ -2417,9 +2417,9 @@
       "m3": 3.7,
       "trend": 21,
       "sd": 27.1,
-      "sortino": 1.7,
+      "sortino": 1.73,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PNQI": {
@@ -2430,9 +2430,9 @@
       "m3": -7.4,
       "trend": -1,
       "sd": 20.7,
-      "sortino": 1.2,
+      "sortino": 1.16,
       "dollarVolM": 0.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ICLN": {
@@ -2443,9 +2443,9 @@
       "m3": -12.5,
       "trend": -16,
       "sd": 27.0,
-      "sortino": 0.48,
+      "sortino": 0.5,
       "dollarVolM": 6.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "TAN": {
@@ -2456,9 +2456,9 @@
       "m3": -17.5,
       "trend": -25,
       "sd": 40.1,
-      "sortino": 0.15,
+      "sortino": 0.17,
       "dollarVolM": 5.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FAN": {
@@ -2469,9 +2469,9 @@
       "m3": -5.8,
       "trend": -7,
       "sd": 20.2,
-      "sortino": 1.27,
+      "sortino": 1.28,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PBW": {
@@ -2482,9 +2482,9 @@
       "m3": -22.7,
       "trend": -26,
       "sd": 41.9,
-      "sortino": 0.24,
+      "sortino": 0.27,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "QCLN": {
@@ -2495,9 +2495,9 @@
       "m3": -8.6,
       "trend": -13,
       "sd": 38.6,
-      "sortino": 0.57,
+      "sortino": 0.6,
       "dollarVolM": 0.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "URA": {
@@ -2508,9 +2508,9 @@
       "m3": -31.8,
       "trend": -30,
       "sd": 44.1,
-      "sortino": 0.63,
+      "sortino": 0.66,
       "dollarVolM": 12.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "NLR": {
@@ -2520,24 +2520,24 @@
       "m6": -34.5,
       "m3": -27.8,
       "trend": -27,
-      "sd": 37.2,
-      "sortino": 0.61,
+      "sd": 37.3,
+      "sortino": 0.63,
       "dollarVolM": 1.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "KROP": {
       "px": 32.13,
       "ret3": 3.3,
-      "m12": 6.6,
+      "m12": 5.2,
       "m6": -7.3,
-      "m3": -17.6,
+      "m3": -18.0,
       "trend": -8,
       "sd": 119.5,
       "sortino": 1.2,
       "dollarVolM": 0.0,
       "bars": 772,
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     "HYDR": {
       "px": 36.57,
@@ -2546,10 +2546,10 @@
       "m6": -43.0,
       "m3": -14.2,
       "trend": -19,
-      "sd": 50.2,
+      "sd": 50.3,
       "sortino": 0.52,
       "dollarVolM": 0.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BATT": {
@@ -2560,9 +2560,9 @@
       "m3": -24.8,
       "trend": -21,
       "sd": 29.9,
-      "sortino": 0.52,
+      "sortino": 0.51,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PPA": {
@@ -2573,9 +2573,9 @@
       "m3": -0.4,
       "trend": -2,
       "sd": 19.8,
-      "sortino": 1.8,
+      "sortino": 1.81,
       "dollarVolM": 1.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XAR": {
@@ -2586,9 +2586,9 @@
       "m3": -7.2,
       "trend": -9,
       "sd": 25.1,
-      "sortino": 1.51,
+      "sortino": 1.54,
       "dollarVolM": 3.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SHLD": {
@@ -2599,9 +2599,9 @@
       "m3": -0.6,
       "trend": -3,
       "sd": 22.2,
-      "sortino": 2.18,
+      "sortino": 2.15,
       "dollarVolM": 4.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "UFO": {
@@ -2611,10 +2611,10 @@
       "m6": -31.2,
       "m3": -6.3,
       "trend": -13,
-      "sd": 34.7,
+      "sd": 34.8,
       "sortino": 1.77,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ARKX": {
@@ -2627,7 +2627,7 @@
       "sd": 30.4,
       "sortino": 1.48,
       "dollarVolM": 1.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VEA": {
@@ -2638,9 +2638,9 @@
       "m3": -6.5,
       "trend": -1,
       "sd": 16.1,
-      "sortino": 1.7,
+      "sortino": 1.71,
       "dollarVolM": 53.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IEFA": {
@@ -2651,9 +2651,9 @@
       "m3": -5.9,
       "trend": -1,
       "sd": 15.3,
-      "sortino": 1.63,
+      "sortino": 1.65,
       "dollarVolM": 56.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EFA": {
@@ -2664,9 +2664,9 @@
       "m3": -5.8,
       "trend": -1,
       "sd": 15.5,
-      "sortino": 1.61,
+      "sortino": 1.63,
       "dollarVolM": 153.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHF": {
@@ -2677,9 +2677,9 @@
       "m3": -6.6,
       "trend": -1,
       "sd": 16.1,
-      "sortino": 1.7,
+      "sortino": 1.71,
       "dollarVolM": 17.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VGK": {
@@ -2689,10 +2689,10 @@
       "m6": -1.2,
       "m3": -5.5,
       "trend": -1,
-      "sd": 15.6,
-      "sortino": 1.64,
+      "sd": 15.7,
+      "sortino": 1.65,
       "dollarVolM": 12.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IEUR": {
@@ -2703,9 +2703,9 @@
       "m3": -5.6,
       "trend": -1,
       "sd": 15.6,
-      "sortino": 1.62,
+      "sortino": 1.63,
       "dollarVolM": 5.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWJ": {
@@ -2716,9 +2716,9 @@
       "m3": -6.2,
       "trend": 0,
       "sd": 20.0,
-      "sortino": 1.28,
+      "sortino": 1.32,
       "dollarVolM": 37.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWG": {
@@ -2729,9 +2729,9 @@
       "m3": -7.7,
       "trend": -3,
       "sd": 17.8,
-      "sortino": 1.51,
+      "sortino": 1.52,
       "dollarVolM": 3.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWU": {
@@ -2744,7 +2744,7 @@
       "sd": 14.6,
       "sortino": 1.83,
       "dollarVolM": 4.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWQ": {
@@ -2755,9 +2755,9 @@
       "m3": -5.8,
       "trend": -3,
       "sd": 17.3,
-      "sortino": 0.89,
+      "sortino": 0.91,
       "dollarVolM": 1.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWC": {
@@ -2768,9 +2768,9 @@
       "m3": -6.1,
       "trend": 0,
       "sd": 15.1,
-      "sortino": 2.02,
+      "sortino": 2.04,
       "dollarVolM": 10.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWA": {
@@ -2781,9 +2781,9 @@
       "m3": -5.6,
       "trend": 0,
       "sd": 18.5,
-      "sortino": 1.1,
+      "sortino": 1.11,
       "dollarVolM": 9.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VPL": {
@@ -2794,9 +2794,9 @@
       "m3": -7.9,
       "trend": -2,
       "sd": 20.4,
-      "sortino": 1.41,
+      "sortino": 1.42,
       "dollarVolM": 1.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "HEFA": {
@@ -2807,9 +2807,9 @@
       "m3": 0.0,
       "trend": 4,
       "sd": 13.8,
-      "sortino": 1.99,
+      "sortino": 2.0,
       "dollarVolM": 1.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FEZ": {
@@ -2820,9 +2820,9 @@
       "m3": -9.0,
       "trend": -3,
       "sd": 18.2,
-      "sortino": 1.44,
+      "sortino": 1.46,
       "dollarVolM": 3.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EFV": {
@@ -2833,9 +2833,9 @@
       "m3": -5.5,
       "trend": 1,
       "sd": 14.5,
-      "sortino": 2.13,
+      "sortino": 2.15,
       "dollarVolM": 9.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EFG": {
@@ -2845,10 +2845,10 @@
       "m6": -5.2,
       "m3": -5.9,
       "trend": -2,
-      "sd": 17.3,
-      "sortino": 1.07,
+      "sd": 17.4,
+      "sortino": 1.08,
       "dollarVolM": 5.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DFAX": {
@@ -2859,9 +2859,9 @@
       "m3": -7.9,
       "trend": -3,
       "sd": 15.5,
-      "sortino": 1.71,
+      "sortino": 1.72,
       "dollarVolM": 1.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IEV": {
@@ -2872,9 +2872,9 @@
       "m3": -5.5,
       "trend": -1,
       "sd": 15.8,
-      "sortino": 1.58,
+      "sortino": 1.59,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VWO": {
@@ -2885,9 +2885,9 @@
       "m3": -9.5,
       "trend": -5,
       "sd": 17.3,
-      "sortino": 1.28,
+      "sortino": 1.27,
       "dollarVolM": 30.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IEMG": {
@@ -2897,10 +2897,10 @@
       "m6": -11.5,
       "m3": -10.4,
       "trend": -5,
-      "sd": 20.6,
-      "sortino": 1.33,
+      "sd": 20.7,
+      "sortino": 1.31,
       "dollarVolM": 49.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EEM": {
@@ -2911,9 +2911,9 @@
       "m3": -10.3,
       "trend": -5,
       "sd": 21.3,
-      "sortino": 1.32,
+      "sortino": 1.3,
       "dollarVolM": 139.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHE": {
@@ -2926,7 +2926,7 @@
       "sd": 17.5,
       "sortino": 1.31,
       "dollarVolM": 5.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPEM": {
@@ -2937,9 +2937,9 @@
       "m3": -9.5,
       "trend": -5,
       "sd": 17.3,
-      "sortino": 1.32,
+      "sortino": 1.31,
       "dollarVolM": 4.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWZ": {
@@ -2950,9 +2950,9 @@
       "m3": -17.8,
       "trend": -14,
       "sd": 28.0,
-      "sortino": 0.45,
+      "sortino": 0.44,
       "dollarVolM": 122.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWW": {
@@ -2965,7 +2965,7 @@
       "sd": 23.0,
       "sortino": 0.78,
       "dollarVolM": 9.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWY": {
@@ -2975,10 +2975,10 @@
       "m6": -24.0,
       "m3": -14.1,
       "trend": -6,
-      "sd": 40.9,
-      "sortino": 1.51,
+      "sd": 40.8,
+      "sortino": 1.45,
       "dollarVolM": 87.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWT": {
@@ -2991,7 +2991,7 @@
       "sd": 31.2,
       "sortino": 1.63,
       "dollarVolM": 67.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "INDA": {
@@ -3001,10 +3001,10 @@
       "m6": 9.3,
       "m3": 5.1,
       "trend": 7,
-      "sd": 14.7,
+      "sd": 14.8,
       "sortino": 0.67,
       "dollarVolM": 42.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FLIN": {
@@ -3017,7 +3017,7 @@
       "sd": 15.3,
       "sortino": 0.71,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MCHI": {
@@ -3027,10 +3027,10 @@
       "m6": -15.0,
       "m3": -13.4,
       "trend": -13,
-      "sd": 26.2,
-      "sortino": 0.49,
+      "sd": 26.3,
+      "sortino": 0.48,
       "dollarVolM": 11.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FXI": {
@@ -3043,7 +3043,7 @@
       "sd": 27.1,
       "sortino": 0.64,
       "dollarVolM": 58.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "KWEB": {
@@ -3054,9 +3054,9 @@
       "m3": -16.4,
       "trend": -20,
       "sd": 33.5,
-      "sortino": 0.05,
+      "sortino": 0.04,
       "dollarVolM": 49.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "CQQQ": {
@@ -3067,9 +3067,9 @@
       "m3": -21.8,
       "trend": -22,
       "sd": 35.0,
-      "sortino": 0.36,
+      "sortino": 0.34,
       "dollarVolM": 3.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ASHR": {
@@ -3080,9 +3080,9 @@
       "m3": -10.1,
       "trend": -9,
       "sd": 23.9,
-      "sortino": 0.69,
+      "sortino": 0.68,
       "dollarVolM": 13.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EWH": {
@@ -3093,9 +3093,9 @@
       "m3": -1.8,
       "trend": 0,
       "sd": 20.2,
-      "sortino": 1.06,
+      "sortino": 1.05,
       "dollarVolM": 6.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EIDO": {
@@ -3106,9 +3106,9 @@
       "m3": -19.3,
       "trend": -18,
       "sd": 25.4,
-      "sortino": -0.82,
+      "sortino": -0.83,
       "dollarVolM": 1.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "ILF": {
@@ -3119,9 +3119,9 @@
       "m3": -15.7,
       "trend": -11,
       "sd": 22.5,
-      "sortino": 0.77,
+      "sortino": 0.78,
       "dollarVolM": 6.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EEMV": {
@@ -3132,9 +3132,9 @@
       "m3": -6.6,
       "trend": -1,
       "sd": 13.7,
-      "sortino": 1.39,
+      "sortino": 1.37,
       "dollarVolM": 2.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DEM": {
@@ -3147,7 +3147,7 @@
       "sd": 14.8,
       "sortino": 1.57,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "AGG": {
@@ -3158,9 +3158,9 @@
       "m3": -0.7,
       "trend": -1,
       "sd": 5.0,
-      "sortino": 1.29,
+      "sortino": 1.34,
       "dollarVolM": 40.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BND": {
@@ -3171,9 +3171,9 @@
       "m3": -0.7,
       "trend": -1,
       "sd": 4.9,
-      "sortino": 1.3,
+      "sortino": 1.35,
       "dollarVolM": 22.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BNDX": {
@@ -3184,9 +3184,9 @@
       "m3": 0.9,
       "trend": 1,
       "sd": 3.8,
-      "sortino": 1.57,
+      "sortino": 1.63,
       "dollarVolM": 9.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "TLT": {
@@ -3197,9 +3197,9 @@
       "m3": -1.5,
       "trend": -3,
       "sd": 12.6,
-      "sortino": 0.24,
+      "sortino": 0.27,
       "dollarVolM": 145.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IEF": {
@@ -3210,9 +3210,9 @@
       "m3": -1.1,
       "trend": -1,
       "sd": 6.1,
-      "sortino": 0.84,
+      "sortino": 0.88,
       "dollarVolM": 37.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SHY": {
@@ -3223,9 +3223,9 @@
       "m3": 0.2,
       "trend": 1,
       "sd": 1.6,
-      "sortino": 3.81,
+      "sortino": 3.88,
       "dollarVolM": 9.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "GOVT": {
@@ -3236,9 +3236,9 @@
       "m3": -0.5,
       "trend": -1,
       "sd": 4.7,
-      "sortino": 1.1,
+      "sortino": 1.14,
       "dollarVolM": 13.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VGIT": {
@@ -3249,9 +3249,9 @@
       "m3": -0.7,
       "trend": -1,
       "sd": 4.3,
-      "sortino": 1.26,
+      "sortino": 1.31,
       "dollarVolM": 11.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VGSH": {
@@ -3262,9 +3262,9 @@
       "m3": 0.2,
       "trend": 1,
       "sd": 1.6,
-      "sortino": 3.97,
+      "sortino": 4.04,
       "dollarVolM": 7.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VGLT": {
@@ -3275,9 +3275,9 @@
       "m3": -1.4,
       "trend": -2,
       "sd": 11.5,
-      "sortino": 0.34,
+      "sortino": 0.38,
       "dollarVolM": 7.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "LQD": {
@@ -3288,9 +3288,9 @@
       "m3": -1.2,
       "trend": -2,
       "sd": 6.8,
-      "sortino": 1.09,
+      "sortino": 1.14,
       "dollarVolM": 353.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VCIT": {
@@ -3301,9 +3301,9 @@
       "m3": -1.0,
       "trend": -1,
       "sd": 5.2,
-      "sortino": 1.68,
+      "sortino": 1.73,
       "dollarVolM": 75.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VCSH": {
@@ -3314,9 +3314,9 @@
       "m3": -0.2,
       "trend": 0,
       "sd": 2.3,
-      "sortino": 3.44,
+      "sortino": 3.51,
       "dollarVolM": 29.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IGSB": {
@@ -3327,9 +3327,9 @@
       "m3": -0.2,
       "trend": 0,
       "sd": 2.3,
-      "sortino": 3.42,
+      "sortino": 3.48,
       "dollarVolM": 12.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "USIG": {
@@ -3340,9 +3340,9 @@
       "m3": -0.9,
       "trend": -1,
       "sd": 5.3,
-      "sortino": 1.49,
+      "sortino": 1.53,
       "dollarVolM": 6.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "HYG": {
@@ -3353,9 +3353,9 @@
       "m3": -2.2,
       "trend": -1,
       "sd": 4.7,
-      "sortino": 2.26,
+      "sortino": 2.31,
       "dollarVolM": 259.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "JNK": {
@@ -3366,9 +3366,9 @@
       "m3": -2.2,
       "trend": -1,
       "sd": 4.8,
-      "sortino": 2.19,
+      "sortino": 2.23,
       "dollarVolM": 32.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SJNK": {
@@ -3379,9 +3379,9 @@
       "m3": -2.0,
       "trend": -1,
       "sd": 4.2,
-      "sortino": 2.32,
+      "sortino": 2.37,
       "dollarVolM": 7.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BKLN": {
@@ -3392,9 +3392,9 @@
       "m3": 1.3,
       "trend": 3,
       "sd": 3.1,
-      "sortino": 3.48,
+      "sortino": 3.49,
       "dollarVolM": 15.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "TIP": {
@@ -3405,9 +3405,9 @@
       "m3": -2.1,
       "trend": -2,
       "sd": 4.4,
-      "sortino": 1.11,
+      "sortino": 1.14,
       "dollarVolM": 13.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VTIP": {
@@ -3418,9 +3418,9 @@
       "m3": -0.5,
       "trend": 0,
       "sd": 1.9,
-      "sortino": 3.7,
+      "sortino": 3.75,
       "dollarVolM": 6.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SCHP": {
@@ -3431,9 +3431,9 @@
       "m3": -2.0,
       "trend": -2,
       "sd": 4.4,
-      "sortino": 1.16,
+      "sortino": 1.2,
       "dollarVolM": 10.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MUB": {
@@ -3444,9 +3444,9 @@
       "m3": 0.3,
       "trend": -1,
       "sd": 4.1,
-      "sortino": 1.16,
+      "sortino": 1.18,
       "dollarVolM": 62.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VTEB": {
@@ -3457,9 +3457,9 @@
       "m3": 0.1,
       "trend": -1,
       "sd": 4.0,
-      "sortino": 1.2,
+      "sortino": 1.22,
       "dollarVolM": 40.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "EMB": {
@@ -3470,9 +3470,9 @@
       "m3": -3.6,
       "trend": -3,
       "sd": 6.9,
-      "sortino": 1.69,
+      "sortino": 1.76,
       "dollarVolM": 68.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MBB": {
@@ -3483,9 +3483,9 @@
       "m3": -1.1,
       "trend": -1,
       "sd": 5.7,
-      "sortino": 1.25,
+      "sortino": 1.32,
       "dollarVolM": 18.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "VMBS": {
@@ -3496,9 +3496,9 @@
       "m3": -1.1,
       "trend": -1,
       "sd": 5.7,
-      "sortino": 1.32,
+      "sortino": 1.37,
       "dollarVolM": 4.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BIL": {
@@ -3511,7 +3511,7 @@
       "sd": 0.2,
       "sortino": null,
       "dollarVolM": 21.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SGOV": {
@@ -3524,7 +3524,7 @@
       "sd": 0.2,
       "sortino": null,
       "dollarVolM": 31.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "JPST": {
@@ -3535,9 +3535,9 @@
       "m3": 0.7,
       "trend": 1,
       "sd": 0.5,
-      "sortino": 18.81,
+      "sortino": 18.87,
       "dollarVolM": 11.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "MINT": {
@@ -3548,9 +3548,9 @@
       "m3": 0.9,
       "trend": 2,
       "sd": 0.3,
-      "sortino": 38.94,
+      "sortino": 38.96,
       "dollarVolM": 5.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "USFR": {
@@ -3561,9 +3561,9 @@
       "m3": 1.0,
       "trend": 2,
       "sd": 0.4,
-      "sortino": 26.4,
+      "sortino": 26.37,
       "dollarVolM": 8.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FLOT": {
@@ -3574,9 +3574,9 @@
       "m3": 1.0,
       "trend": 2,
       "sd": 1.3,
-      "sortino": 5.34,
+      "sortino": 5.33,
       "dollarVolM": 5.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BSV": {
@@ -3587,9 +3587,9 @@
       "m3": -0.1,
       "trend": 0,
       "sd": 2.2,
-      "sortino": 2.9,
+      "sortino": 2.96,
       "dollarVolM": 8.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BIV": {
@@ -3600,9 +3600,9 @@
       "m3": -1.0,
       "trend": -1,
       "sd": 5.1,
-      "sortino": 1.31,
+      "sortino": 1.37,
       "dollarVolM": 6.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FBND": {
@@ -3613,9 +3613,9 @@
       "m3": -1.0,
       "trend": -1,
       "sd": 5.0,
-      "sortino": 1.4,
+      "sortino": 1.46,
       "dollarVolM": 6.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PFF": {
@@ -3626,9 +3626,9 @@
       "m3": -6.9,
       "trend": -6,
       "sd": 8.5,
-      "sortino": 0.67,
+      "sortino": 0.72,
       "dollarVolM": 13.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PGX": {
@@ -3639,9 +3639,9 @@
       "m3": -5.1,
       "trend": -6,
       "sd": 8.3,
-      "sortino": 0.48,
+      "sortino": 0.52,
       "dollarVolM": 8.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PGF": {
@@ -3652,9 +3652,9 @@
       "m3": -4.3,
       "trend": -5,
       "sd": 8.5,
-      "sortino": 0.49,
+      "sortino": 0.51,
       "dollarVolM": 0.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PSK": {
@@ -3667,7 +3667,7 @@
       "sd": 8.1,
       "sortino": 0.37,
       "dollarVolM": 0.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "CWB": {
@@ -3678,9 +3678,9 @@
       "m3": -9.5,
       "trend": -7,
       "sd": 13.8,
-      "sortino": 1.39,
+      "sortino": 1.42,
       "dollarVolM": 1.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "FPE": {
@@ -3691,9 +3691,9 @@
       "m3": -2.6,
       "trend": -2,
       "sd": 4.9,
-      "sortino": 2.31,
+      "sortino": 2.34,
       "dollarVolM": 1.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "JEPI": {
@@ -3704,9 +3704,9 @@
       "m3": 1.4,
       "trend": 4,
       "sd": 10.5,
-      "sortino": 1.47,
+      "sortino": 1.46,
       "dollarVolM": 7.9,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "JEPQ": {
@@ -3717,9 +3717,9 @@
       "m3": -5.2,
       "trend": -1,
       "sd": 17.0,
-      "sortino": 1.44,
+      "sortino": 1.43,
       "dollarVolM": 11.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "QYLD": {
@@ -3730,9 +3730,9 @@
       "m3": -5.9,
       "trend": -2,
       "sd": 14.7,
-      "sortino": 1.25,
+      "sortino": 1.24,
       "dollarVolM": 6.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "XYLD": {
@@ -3745,7 +3745,7 @@
       "sd": 10.9,
       "sortino": 1.58,
       "dollarVolM": 0.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "RYLD": {
@@ -3756,9 +3756,9 @@
       "m3": -4.6,
       "trend": 1,
       "sd": 12.9,
-      "sortino": 1.1,
+      "sortino": 1.11,
       "dollarVolM": 0.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DIVO": {
@@ -3769,9 +3769,9 @@
       "m3": -4.5,
       "trend": 1,
       "sd": 11.0,
-      "sortino": 2.03,
+      "sortino": 2.04,
       "dollarVolM": 1.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SVOL": {
@@ -3782,9 +3782,9 @@
       "m3": -11.1,
       "trend": -4,
       "sd": 27.4,
-      "sortino": 0.38,
+      "sortino": 0.37,
       "dollarVolM": 0.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SPYI": {
@@ -3797,20 +3797,20 @@
       "sd": 13.2,
       "sortino": 1.75,
       "dollarVolM": 4.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "JEPY": {
       "px": 44.04,
-      "ret3": 20.9,
+      "ret3": 21.0,
       "m12": 18.3,
       "m6": 5.9,
       "m3": 1.6,
       "trend": 6,
       "sd": 13.4,
-      "sortino": 1.96,
+      "sortino": 1.97,
       "dollarVolM": 0.0,
-      "bars": 224,
+      "bars": 223,
       "asOf": "2024-09-25"
     },
     "DBC": {
@@ -3821,9 +3821,9 @@
       "m3": -6.3,
       "trend": 0,
       "sd": 17.2,
-      "sortino": 1.0,
+      "sortino": 0.99,
       "dollarVolM": 0.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PDBC": {
@@ -3834,9 +3834,9 @@
       "m3": -6.5,
       "trend": 0,
       "sd": 17.4,
-      "sortino": 0.95,
+      "sortino": 0.94,
       "dollarVolM": 5.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "GSG": {
@@ -3849,7 +3849,7 @@
       "sd": 20.3,
       "sortino": 1.11,
       "dollarVolM": 1.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DJP": {
@@ -3862,7 +3862,7 @@
       "sd": 17.2,
       "sortino": 1.11,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "DBA": {
@@ -3873,9 +3873,9 @@
       "m3": -8.5,
       "trend": -3,
       "sd": 14.1,
-      "sortino": 1.08,
+      "sortino": 1.07,
       "dollarVolM": 1.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "BCI": {
@@ -3886,9 +3886,9 @@
       "m3": -8.4,
       "trend": -2,
       "sd": 14.8,
-      "sortino": 1.16,
+      "sortino": 1.17,
       "dollarVolM": 1.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "COMT": {
@@ -3901,7 +3901,7 @@
       "sd": 18.6,
       "sortino": 1.05,
       "dollarVolM": 0.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "USO": {
@@ -3914,7 +3914,7 @@
       "sd": 38.1,
       "sortino": 1.07,
       "dollarVolM": 13.5,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "UNG": {
@@ -3924,10 +3924,10 @@
       "m6": -14.9,
       "m3": -1.7,
       "trend": -5,
-      "sd": 58.3,
-      "sortino": -0.4,
+      "sd": 58.2,
+      "sortino": -0.36,
       "dollarVolM": 16.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "GLD": {
@@ -3938,9 +3938,9 @@
       "m3": -16.5,
       "trend": -14,
       "sd": 22.0,
-      "sortino": 1.43,
+      "sortino": 1.44,
       "dollarVolM": 119.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IAU": {
@@ -3951,9 +3951,9 @@
       "m3": -16.4,
       "trend": -14,
       "sd": 21.9,
-      "sortino": 1.44,
+      "sortino": 1.46,
       "dollarVolM": 18.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "GLDM": {
@@ -3964,9 +3964,9 @@
       "m3": -16.4,
       "trend": -14,
       "sd": 21.9,
-      "sortino": 1.45,
+      "sortino": 1.47,
       "dollarVolM": 20.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SGOL": {
@@ -3977,9 +3977,9 @@
       "m3": -16.4,
       "trend": -14,
       "sd": 21.9,
-      "sortino": 1.45,
+      "sortino": 1.47,
       "dollarVolM": 6.4,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SLV": {
@@ -3989,10 +3989,10 @@
       "m6": -38.0,
       "m3": -31.4,
       "trend": -31,
-      "sd": 43.8,
+      "sd": 43.9,
       "sortino": 0.97,
       "dollarVolM": 33.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SIVR": {
@@ -4003,9 +4003,9 @@
       "m3": -31.4,
       "trend": -31,
       "sd": 43.9,
-      "sortino": 0.97,
+      "sortino": 0.98,
       "dollarVolM": 4.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PPLT": {
@@ -4016,9 +4016,9 @@
       "m3": -25.1,
       "trend": -24,
       "sd": 36.9,
-      "sortino": 0.71,
+      "sortino": 0.73,
       "dollarVolM": 1.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "PALL": {
@@ -4031,7 +4031,7 @@
       "sd": 42.7,
       "sortino": 0.11,
       "dollarVolM": 0.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "GDX": {
@@ -4042,9 +4042,9 @@
       "m3": -20.1,
       "trend": -8,
       "sd": 41.2,
-      "sortino": 1.49,
+      "sortino": 1.5,
       "dollarVolM": 155.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "GDXJ": {
@@ -4055,9 +4055,9 @@
       "m3": -26.2,
       "trend": -14,
       "sd": 45.9,
-      "sortino": 1.43,
+      "sortino": 1.44,
       "dollarVolM": 19.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "SIL": {
@@ -4068,9 +4068,9 @@
       "m3": -28.6,
       "trend": -17,
       "sd": 45.2,
-      "sortino": 1.48,
+      "sortino": 1.49,
       "dollarVolM": 3.2,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "GLTR": {
@@ -4083,7 +4083,7 @@
       "sd": 27.9,
       "sortino": 1.13,
       "dollarVolM": 0.1,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "IBIT": {
@@ -4172,9 +4172,9 @@
       "m3": -36.6,
       "trend": -28,
       "sd": 49.7,
-      "sortino": 0.59,
+      "sortino": 0.57,
       "dollarVolM": 64.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "AOA": {
@@ -4185,9 +4185,9 @@
       "m3": -4.4,
       "trend": 0,
       "sd": 12.2,
-      "sortino": 1.99,
+      "sortino": 1.94,
       "dollarVolM": 0.7,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "AOR": {
@@ -4198,9 +4198,9 @@
       "m3": -3.5,
       "trend": 0,
       "sd": 9.6,
-      "sortino": 2.0,
+      "sortino": 2.03,
       "dollarVolM": 1.8,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "AOM": {
@@ -4211,9 +4211,9 @@
       "m3": -2.5,
       "trend": 0,
       "sd": 7.2,
-      "sortino": 2.22,
+      "sortino": 2.18,
       "dollarVolM": 2.6,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "AOK": {
@@ -4224,9 +4224,9 @@
       "m3": -2.1,
       "trend": 0,
       "sd": 6.1,
-      "sortino": 2.27,
+      "sortino": 2.3,
       "dollarVolM": 1.3,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     },
     "NTSX": {
@@ -4237,9 +4237,9 @@
       "m3": -4.8,
       "trend": 0,
       "sd": 15.4,
-      "sortino": 1.72,
+      "sortino": 1.74,
       "dollarVolM": 0.0,
-      "bars": 773,
+      "bars": 772,
       "asOf": "2026-12-03"
     }
   }
